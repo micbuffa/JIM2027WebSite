@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'IFC 2026',
-  tagline: 'International FAUST Conference 2026 - Cannes - France\n28-29 May | Opening 9:30 AM - Closing 7:30 PM',
+  title: 'JIM 2027',
+  tagline: "Journées d'Informatique Musicale 2027 — Cannes, France\n31 mai – 4 juin 2027 | Campus Georges Méliès",
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,10 +15,11 @@ const config: Config = {
   },
 
     url: 'https://micbuffa.github.io',
-  baseUrl: '/IFC2026website/',   // ✅ not "/index.html" and must end with "/"
+  baseUrl: '/JIM2027WebSite/',   // ✅ not "/index.html" and must end with "/"
+  //baseUrl: '/',
   organizationName: 'micbuffa',
-  projectName: 'IFC2026website',
-  trailingSlash: false,
+  projectName: 'JIM2027WebSite',
+  trailingSlash: true,
   deploymentBranch: 'gh-pages',
   onBrokenLinks: 'throw',
 
@@ -26,8 +27,8 @@ const config: Config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'fr',
+    locales: ['fr'],
   },
 
   presets: [
@@ -35,11 +36,11 @@ const config: Config = {
       'classic',
       {
         docs: {
-          sidebarPath: './sidebars.ts',
+          sidebarPath: './sidebars.ts'
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          //editUrl:
+          //  'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
         blog: {
           showReadingTime: true,
@@ -49,8 +50,8 @@ const config: Config = {
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/micbuffa/IFC2026website',
+          //editUrl:
+          //  'https://github.com/micbuffa/IFC2026website',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -70,29 +71,26 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'IFC2026',
+      title: 'JIM 2027',
       logo: {
-        alt: 'My Site Logo',
-      src: 'img/ifc24_cyan.png',
+        alt: 'Logo JIM 2027',
+        src: 'img/jim2027_logo.jpg',
       },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'CfP',
+          label: 'Appel à contributions',
         },
-        {to: '/docs/dates', label: 'Important Dates', position: 'left'},
-        {to: '/docs/program', label: 'Program', position: 'left'},
-        {to: '/docs/keynotes', label: 'Keynotes', position: 'left'},
-
-        {to: '/docs/committees', label: 'Committees', position: 'left'},
-        {to: '/docs/registration', label: 'Registration', position: 'left'},
-        {to: '/docs/venue', label: 'Venue', position: 'left'},
-        {to: '/docs/codeofconduct', label: 'Code of conduct', position: 'left'},
-
-
-
+        {to: '/docs/dates', label: 'Dates importantes', position: 'left'},
+        {to: '/docs/program', label: 'Programme', position: 'left'},
+        {to: '/docs/keynotes', label: 'Conférenciers invités', position: 'left'},
+        {to: '/docs/committees', label: 'Comités', position: 'left'},
+        {to: '/docs/registration', label: 'Inscriptions', position: 'left'},
+        {to: '/docs/sponsors', label: 'Sponsors', position: 'left'},
+        {to: '/docs/venue', label: 'Lieu & Accès', position: 'left'},
+        {to: '/docs/codeofconduct', label: 'Code de conduite', position: 'left'},
       ],
     },
     footer: {
@@ -104,15 +102,19 @@ const config: Config = {
             {
               label: 'Email',
               href: 'mailto:michel.buffa@univ-cotedazur.fr',
-            }
+            },
           ],
         },
         {
-          title: 'About',
+          title: 'Liens',
           items: [
             {
-              label: 'GitHub of this site',
-              href: 'https://github.com/micbuffa/IFC2026website',
+              label: 'Dépôt GitHub',
+              href: 'https://github.com/micbuffa/JIM2027WebSite',
+            },
+            {
+              label: 'Éditions antérieures des JIM',
+              href: 'https://jimlac25.inria.fr/jim/#editions-anterieures',
             },
           ],
         },
