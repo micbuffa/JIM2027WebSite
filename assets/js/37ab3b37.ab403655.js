@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkjim_2027=globalThis.webpackChunkjim_2027||[]).push([[3489],{8437:e=>{e.exports=JSON.parse('{"metadata":{"permalink":"/JIM2027WebSite/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
