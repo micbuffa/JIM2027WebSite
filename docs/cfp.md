@@ -10,7 +10,9 @@ La 34<sup>e</sup> édition des JIM se tiendra du **31 mai au 4 juin 2027 à Cann
 
 ## Thématiques
 
-Les thèmes habituels des JIM des années précédentes sont repris et réactualisés :
+Les thèmes habituels des JIM des années précédentes sont repris et réactualisés.
+
+Nous souhaitons également mettre un accent particulier sur **le geste, l’expressivité et l’accessibilité dans les nouvelles lutheries numériques** : comment concevoir des instruments, des interfaces multimodales (haptiques, vibrotactiles, immersives) et des systèmes interactifs (y compris assistés par IA) qui placent le corps, l’inclusion et la pratique artistique vivante au cœur de la création musicale ? Des contributions sur ce thème seront particulièrement appréciées, tout comme des réflexions sur ces enjeux dans des contributions centrées sur d’autres thèmes.
 
 ### Systèmes, matériels, logiciels et corpus
 - Développement de logiciels, d’environnements, d’interfaces, de dispositifs pour l’informatique musicale, logiciels libres
